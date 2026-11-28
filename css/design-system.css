@@ -339,6 +339,9 @@ select:focus-visible, [tabindex]:focus-visible {
 .hero-portrait > img { width:100%; max-height:540px; object-fit:cover; object-position:center 25%; border:1px solid var(--color-border); border-radius:var(--radius); filter:saturate(.78); }
 .hero-process { display:flex; flex-wrap:wrap; justify-content:center; gap:.35rem .55rem; padding:1rem; margin-top:1rem; border:1px solid var(--color-border); border-radius:var(--radius); background:var(--color-bg-soft); color:var(--color-text-muted); font-size:.82rem; }
 .hero-process span:nth-of-type(2) { color:var(--color-accent-soft); }
+.hero-process { flex-direction:column; flex-wrap:nowrap; align-items:center; gap:.4rem; }
+.hero-process .hp-row { display:flex; align-items:center; justify-content:center; gap:.42rem; white-space:nowrap; }
+@media(max-width:640px){ .hero-process .hp-row { gap:.3rem; font-size:.7rem; } }
 .case-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.25rem; margin-top:2.5rem; }
 .case-card { overflow:hidden; background:var(--color-bg-soft); border:1px solid var(--color-border); border-radius:var(--radius); }
 .case-image { display:block; overflow:hidden; aspect-ratio:16/10; background:var(--color-surface); }
