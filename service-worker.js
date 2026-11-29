@@ -3,7 +3,7 @@
    cache-first for static assets (images/icons/fonts),
    with an offline fallback page. */
 
-const CACHE_VERSION = 'v15';
+const CACHE_VERSION = 'v16';
 const CACHE_NAME = `omar-growth-hub-${CACHE_VERSION}`;
 
 const PRECACHE_URLS = [
@@ -15,15 +15,14 @@ const PRECACHE_URLS = [
   './print-growth-strategy.html',
   './data/campaign-inventory.json',
   './js/case-study.js',
-  './js/campaign-portfolio.js?v=10',
+  './js/campaign-portfolio.js?v=11',
   './js/selected-campaign.js',
-  './media-buying-course.html',
   './offline.html',
   './manifest.json',
   './css/design-system.css',
-  './images/omar-profile.png',
-  './images/offerhub-preview.png',
-  './images/clinicos-preview.png',
+  './images/omar-profile.webp',
+  './images/offerhub-preview.webp',
+  './images/clinicos-preview.webp',
   './images/photo-2.jpg',
   './icons/icon-192x192.png',
   './icons/icon-512x512.png'

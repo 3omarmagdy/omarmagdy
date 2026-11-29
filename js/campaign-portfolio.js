@@ -10,9 +10,14 @@
   var clearFilters = document.getElementById("clear-campaign-filters");
   var count = document.getElementById("campaign-count");
   var statusLabels = {
-    full: "Full case study",
-    partial: "Documented campaign record",
-    showcase: "Campaign Showcase"
+    full: "دراسة حالة كاملة",
+    partial: "سجل حملة موثق",
+    showcase: "لقطة من Ads Manager"
+  };
+  // Two record titles are stored in English in the data file; show them in Arabic on this page.
+  var titleAr = {
+    "Medical clinic - Active Engagement": "عيادة طبية - حملة تفاعل شغالة",
+    "Cosmetics & Skincare - Active Engagement": "مستحضرات تجميل وعناية بالبشرة - حملة تفاعل شغالة"
   };
 
   function createElement(tag, className, text) {
@@ -33,9 +38,9 @@
   }
 
   function showLoadError() {
-    catalog.replaceChildren(createElement("p", "catalog-state", "Campaign data could not be loaded."));
+    catalog.replaceChildren(createElement("p", "catalog-state", "تعذر تحميل بيانات الحملات."));
     catalog.setAttribute("aria-busy", "false");
-    count.textContent = "Portfolio records are unavailable.";
+    count.textContent = "سجلات البورتفوليو غير متاحة حاليًا.";
   }
 
   function render(inventory) {
@@ -60,13 +65,13 @@
       .forEach(function (value) { addOption(typeFilter, value, statusLabels[value] || value); });
 
     if (records.some(function (record) { return record.featured; })) {
-      addOption(featuredFilter, "true", "Featured selections");
+      addOption(featuredFilter, "true", "الحملات المختارة");
     }
 
     catalog.replaceChildren();
     var groups = new Map();
     records.forEach(function (record) {
-      var category = record.category || record.industry || "Other records";
+      var category = record.category || record.industry || "سجلات أخرى";
       if (!groups.has(category)) {
         var section = createElement("section", "category-block");
         section.setAttribute("aria-label", category);
@@ -84,13 +89,13 @@
       if (record.image) {
         var image = createElement("img", "result-image");
         image.src = record.image;
-        image.alt = record.imageAlt || record.title || "Campaign visual";
+        image.alt = record.imageAlt || record.title || "صورة الحملة";
         image.loading = "lazy";
         image.onerror = function () { image.remove(); };
         card.appendChild(image);
       }
 
-      card.appendChild(createElement("h4", "result-title", record.title || "Untitled portfolio record"));
+      card.appendChild(createElement("h4", "result-title", titleAr[record.title] || record.title || "سجل بدون عنوان"));
       card.appendChild(createElement("p", "result-industry", record.industry || category));
       if (record.objective && record.verificationStatus === "verified") {
         card.appendChild(createElement("p", "result-objective", record.objective));
@@ -103,7 +108,7 @@
           var isPrimaryMetric = metric.label === record.primaryMetric;
           var row = createElement("div", "result-metric" + (isPrimaryMetric ? " result-metric-primary" : ""));
           var label = createElement("span", "lbl", metric.label);
-          if (isPrimaryMetric) label.appendChild(createElement("span", "metric-priority", "Primary"));
+          if (isPrimaryMetric) label.appendChild(createElement("span", "metric-priority", "الأساسي"));
           row.appendChild(label);
           row.appendChild(createElement("span", "val", metric.value));
           metricList.appendChild(row);
@@ -115,10 +120,10 @@
       if (record.strategySummary) card.appendChild(createElement("p", "result-strategy", record.strategySummary));
 
       var footer = createElement("div", "result-card-footer");
-      footer.appendChild(createElement("span", "record-status", statusLabels[record.caseStudyStatus] || "Portfolio record"));
-      if (record.featured) footer.appendChild(createElement("span", "featured-status", "Featured selection"));
+      footer.appendChild(createElement("span", "record-status", statusLabels[record.caseStudyStatus] || "سجل في البورتفوليو"));
+      if (record.featured) footer.appendChild(createElement("span", "featured-status", "حملة مختارة"));
       if (record.caseStudyStatus === "partial" || record.caseStudyStatus === "full") {
-        var link = createElement("a", "record-link", record.caseStudyStatus === "full" ? "Read full case study" : "View campaign record");
+        var link = createElement("a", "record-link", record.caseStudyStatus === "full" ? "اقرأ دراسة الحالة كاملة" : "شوف سجل الحملة");
         link.href = "case-study.html?id=" + encodeURIComponent(record.id);
         footer.appendChild(link);
       }
@@ -126,7 +131,7 @@
       groups.get(category).querySelector(".results-grid").appendChild(card);
     });
 
-    var emptyState = createElement("p", "catalog-state", "No campaign records match these selections. Clear filters or try another term.");
+    var emptyState = createElement("p", "catalog-state", "مفيش سجلات حملات مطابقة للاختيارات دي. امسح الفلاتر أو جرّب كلمة تانية.");
     emptyState.id = "campaign-empty-state";
     emptyState.hidden = true;
     catalog.appendChild(emptyState);
@@ -152,7 +157,7 @@
         section.hidden = !section.querySelector(".result-card:not([hidden])");
       });
       emptyState.hidden = visibleCount > 0;
-      count.textContent = visibleCount + (visibleCount === 1 ? " listed portfolio record" : " listed portfolio records");
+      count.textContent = visibleCount + (visibleCount === 1 ? " سجل معروض" : " سجل معروض");
     }
 
     clearFilters.addEventListener("click", function () {

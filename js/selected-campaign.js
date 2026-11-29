@@ -3,6 +3,32 @@
 
   var target = document.getElementById("featured-campaign");
   if (!target) return;
+  var metricEn = {
+    "محادثات بدأت": "Messaging conversations started", "محادثات بدأت (Messaging)": "Messaging conversations started",
+    "تكلفة المحادثة": "Cost per messaging conversation", "إجمالي الإنفاق": "Total spend", "الميزانية": "Budget",
+    "مشتريات من الموقع": "Website purchases", "تكلفة المشتراة": "Cost per purchase", "تكلفة المشترى": "Cost per purchase",
+    "عملاء محتملين (Leads)": "Leads", "تكلفة العميل المحتمل": "Cost per lead", "التكلفة": "Cost",
+    "متابعين جدد": "New followers", "تكلفة المتابع": "Cost per follower", "مشاهدات": "Views",
+    "تفاعلات على المحتوى": "Content engagements", "تفاعلات": "Engagements", "تكلفة التفاعل": "Cost per engagement",
+    "زيارات ملف الصفحة": "Page profile visits", "تكلفة الزيارة": "Cost per visit", "نقرات على الرابط": "Link clicks",
+    "تكلفة النقرة": "Cost per click", "النقرات": "Clicks", "تكلفة النتيجة": "Cost per result", "تكلفة التحويل": "Cost per conversion",
+    "الإضافات للعربة": "Adds to cart", "الإضافات": "Adds", "تكلفة الإضافة": "Cost per add", "الحجوزات": "Bookings",
+    "تكلفة الحجز": "Cost per booking", "العملاء المؤهلين": "Qualified leads", "الزيارات": "Visits", "الطلبات": "Orders",
+    "تكلفة الطلب": "Cost per order", "التسجيلات": "Sign-ups", "تكلفة التسجيل": "Cost per sign-up",
+    "العملاء المتوقعين": "Prospects", "حالات جديدة": "New cases"
+  };
+  var categoryEn = {
+    "🩺 القطاع الطبي": "Medical", "🛍️ التجارة الإلكترونية": "E-commerce", "📈 حملات عامة وحجم كبير": "High-volume campaigns",
+    "💄 التجميل والعناية": "Beauty and care", "💍 المناسبات والأفراح": "Events and weddings",
+    "🏡 العقارات — السوق السعودي": "Real estate, Saudi market", "🏘️ العقارات — السوق المصري": "Real estate, Egyptian market",
+    "🍽️ المطاعم والأطعمة": "Restaurants and food", "✈️ السفر والسياحة": "Travel and tourism", "👶 الأطفال والأمومة": "Kids and maternity"
+  };
+  // English translations of client quotes stored in Arabic in the data file.
+  var quoteEn = {
+    "ارقامك بتزيد — ASC - UGC2 حملة كويسة جداً 1.3K مشتريات من الموقع والتكلفة منخفضة": "Your numbers keep growing. ASC - UGC2 is a very good campaign: 1.3K purchases from the site and the cost is low.",
+    "صاحب متجر ASC": "ASC store owner", "تجارة إلكترونية": "E-commerce"
+  };
+  function tr(map, value) { return map[value] || value; }
 
   fetch("data/campaign-inventory.json", { cache: "no-cache" })
     .then(function (response) {
@@ -30,7 +56,7 @@
       var testimonial = (record.relatedTestimonials || [])[0];
 
       label.className = "case-kicker";
-      label.textContent = (record.caseStudyStatus === "partial" ? "Documented campaign record" : "Campaign showcase") + " · " + (record.category || record.industry || "");
+      label.textContent = (record.caseStudyStatus === "partial" ? "Documented campaign record" : "Ads Manager screenshot") + " · " + tr(categoryEn, record.category || record.industry || "");
       title.textContent = record.title;
       copy.append(label, title);
       var metrics = (record.metrics || []).filter(function (metric) { return metric.label && metric.value; });
@@ -46,7 +72,7 @@
           var value = document.createElement("strong");
           value.textContent = metric.value;
           var metricName = document.createElement("span");
-          metricName.textContent = metric.label;
+          metricName.textContent = tr(metricEn, metric.label);
           item.append(value, metricName);
           metricGrid.appendChild(item);
         });
@@ -56,8 +82,8 @@
         var testimonialLabel = document.createElement("p");
         testimonialLabel.className = "feature-evidence-label";
         testimonialLabel.textContent = "Related client feedback";
-        quote.textContent = testimonial.quote;
-        attribution.textContent = [testimonial.author, testimonial.role].filter(Boolean).join(" · ");
+        quote.textContent = tr(quoteEn, testimonial.quote);
+        attribution.textContent = [tr(quoteEn, testimonial.author), tr(quoteEn, testimonial.role)].filter(Boolean).join(" · ") + (quoteEn[testimonial.quote] ? " · translated from Arabic" : "");
         copy.append(testimonialLabel, quote, attribution);
       }
       if (!record.dateRange || !record.metricContext) {
