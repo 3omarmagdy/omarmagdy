@@ -116,7 +116,7 @@ html[lang=ar] .cat::after{background:linear-gradient(270deg,var(--line),transpar
 
 /* ---------- image tiles ---------- */
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.tiles.feat{grid-template-columns:repeat(3,1fr);gap:20px}
+.tiles.feat{grid-template-columns:repeat(2,1fr);gap:20px;max-width:760px;margin-inline:auto}
 .tile{position:relative;display:block;border-radius:var(--r);overflow:hidden;
   border:1px solid var(--line-soft);background:var(--panel);
   transition:border-color .2s,transform .2s}
@@ -130,9 +130,15 @@ html[lang=ar] .cat::after{background:linear-gradient(270deg,var(--line),transpar
   color:#0A0A0A;background:linear-gradient(135deg,#E8C547,#C9A227);
   border-radius:6px;padding:4px 10px}
 html[lang=ar] .tile .tag{letter-spacing:.02em}
+.feat .tile .tag{position:relative;top:auto;inset-inline-start:auto;display:inline-block;margin:12px 0 0 12px}
+html[dir=rtl] .feat .tile .tag{margin:12px 12px 0 0}
 .tiles.tall{grid-template-columns:repeat(2,1fr)}
 .tall .frame{aspect-ratio:1/1.9}
 @media(max-width:560px){.tiles.tall{grid-template-columns:1fr}}
+.tiles.tall3{grid-template-columns:repeat(3,1fr)}
+.tall3 .frame{aspect-ratio:1/1.62}
+@media(max-width:900px){.tiles.tall3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.tiles.tall3{grid-template-columns:1fr}}
 @media(max-width:900px){.tiles,.tiles.feat{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.tiles{gap:10px}.frame img{inset:6px;max-width:calc(100% - 12px);max-height:calc(100% - 12px)}}
 
