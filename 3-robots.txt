@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+
+# AI search crawlers, explicitly allowed
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Training crawlers are not restricted either
+User-agent: GPTBot
+Allow: /
+
+Sitemap: https://3omarmagdy.vercel.app/sitemap.xml
