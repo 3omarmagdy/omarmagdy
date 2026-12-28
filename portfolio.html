@@ -21,6 +21,13 @@
 <meta property="og:url" content="https://3omarmagdy.vercel.app/portfolio.html">
 <meta property="og:image" content="https://3omarmagdy.vercel.app/images/social-preview.jpg">
 <link rel="preload" as="image" href="images/omar-profile.webp" fetchpriority="high">
+<style>
+/* Mobile: make the WhatsApp CTA the primary hero action (desktop unchanged) */
+@media (max-width:760px){
+  .hero-cta .btn-wa{background:linear-gradient(135deg,#E8C547,#C9A227);color:#0A0A0A;order:-1}
+  .hero-cta .btn-results{border:1px solid var(--line);color:var(--ink);background:transparent}
+}
+</style>
 </head>
 <body>
 <a href="#top-results" class="skip-link">تخطي إلى المحتوى</a>
@@ -35,7 +42,7 @@
       <li><a href="projects.html">مشاريع الويب</a></li>
     </ul>
     <a class="lang" href="index.html" hreflang="en" lang="en" dir="ltr" aria-label="Switch to the English page">English</a>
-    <a class="nav-cta" href="https://wa.me/201102418143?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%BA%D9%84%D9%8A" target="_blank" rel="noopener" data-track="Lead">تواصل</a>
+    <a class="nav-cta" href="https://wa.me/201102418143?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%BA%D9%84%D9%8A" target="_blank" rel="noopener" data-track="Contact">تواصل</a>
   </div>
 </nav>
 
@@ -46,12 +53,10 @@
       <span class="eyebrow">ميديا باير على ميتا · القاهرة</span>
       <h1>عمر مجدي<br><span class="gold">ميديا باير على ميتا</span></h1>
       <p class="lead">بشغّل حملات ميتا لشركات بتبيع عن طريق المحادثات أو المتجر: عيادات خاصة، متجر تقسيط موبايلات، وبراند ملابس. 25 حملة موثقة على الصفحة دي بلقطات من حسابات الإعلانات، منها 8,148 محادثة في شهر بتكلفة 2.07 جنيه للمحادثة، و1,300 عملية شراء بـ86.90 جنيه للعملية.</p>
-      <p class="cred">متاح للشغل الكامل (فُل تايم) — القاهرة أو ريموت.</p>
-      <p class="cred" style="margin-top:6px;font-size:.88rem;color:var(--mut);font-weight:500">ميديا باير مستقل من 2021 · ميتا الأول، ومعاها جوجل وتيك توك وسناب شوت للي محتاجها.</p>
+      <p class="cred" style="margin-top:6px;font-size:.88rem;color:var(--mut);font-weight:500">ميديا باير مستقل من 2018 · ميتا الأول، ومعاها جوجل وتيك توك وسناب شوت للي محتاجها.</p>
       <div class="hero-cta">
-        <a href="#top-results" class="btn btn-gold">شوف النتائج</a>
-        <a href="Omar-Magdy-CV.pdf" class="btn btn-ghost" download>حمّل السيرة الذاتية (PDF)</a>
-        <a href="https://wa.me/201102418143?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%BA%D9%84%D9%8A" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-track="Lead">تواصل على واتساب</a>
+        <a href="#top-results" class="btn btn-gold btn-results">شوف النتائج</a>
+        <a href="https://wa.me/201102418143?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%BA%D9%84%D9%8A" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-wa" data-track="Contact">تواصل على واتساب</a>
       </div>
     </div>
     <div class="hero-photo">
@@ -225,7 +230,7 @@
     <div class="cta-box">
       <h2>هل تريد مناقشة حملتك؟</h2>
       <p>تواصل معي لمناقشة هدف عملك والسياق المتاح، وتحديد الخطوة المناسبة لأداء الحملة.</p>
-      <a href="https://wa.me/201102418143?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%BA%D9%84%D9%8A" target="_blank" rel="noopener noreferrer" class="btn btn-gold" data-track="Lead">تواصل معي على واتساب</a>
+      <a href="https://wa.me/201102418143?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%BA%D9%84%D9%8A" target="_blank" rel="noopener noreferrer" class="btn btn-gold" data-track="Contact">تواصل معي على واتساب</a>
     </div>
   </div>
 </section>
@@ -234,7 +239,7 @@
 <footer>
   <div class="wrap">
     <p>© 2026 Omar Magdy — Omar Growth Hub. جميع الحقوق محفوظة.</p>
-    <p style="margin-top:8px;font-size:.8rem;color:var(--mut2)">آخر تحديث: 10 ديسمبر 2026</p>
+    <p style="margin-top:8px;font-size:.8rem;color:var(--mut2)">آخر تحديث: 28 ديسمبر 2026</p>
     <div class="foot-links">
       <a href="https://wa.me/201102418143?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%BA%D9%84%D9%8A" target="_blank" rel="noopener noreferrer">واتساب</a>
       <a href="https://instagram.com/Omar.Growth.Hub" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -242,12 +247,13 @@
       <a href="https://linkedin.com/in/omargrowthhub" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="mailto:omarelbendary51@gmail.com">omarelbendary51@gmail.com</a>
       <a href="Omar-Magdy-CV.pdf" download>السيرة الذاتية (PDF)</a>
+      <a href="privacy-ar.html">سياسة الخصوصية</a>
       <a href="index.html" hreflang="en">English</a>
     </div>
   </div>
 </footer>
 <script src="js/analytics-config.js" defer></script>
 <script>if ('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('service-worker.js').catch(() => {});});}</script>
-<a href="https://wa.me/201102418143?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%BA%D9%84%D9%8A" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="راسلني على واتساب" data-track="Lead"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4c-4.34 0-7.87 3.53-7.87 7.87 0 1.39.36 2.73 1.05 3.92L4 20l4.34-1.14a7.86 7.86 0 0 0 3.71.95h.01c4.34 0 7.87-3.53 7.87-7.87a7.85 7.85 0 0 0-2.33-5.62zm-5.55 12.1h-.01a6.55 6.55 0 0 1-3.34-.92l-.24-.14-2.48.65.66-2.42-.16-.25a6.55 6.55 0 0 1-1-3.49c0-3.62 2.95-6.57 6.58-6.57a6.53 6.53 0 0 1 4.65 1.93 6.53 6.53 0 0 1 1.92 4.65c0 3.63-2.95 6.56-6.58 6.56zm3.6-4.92c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1-.13.2-.5.64-.62.77-.11.13-.23.15-.42.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.35-.11-.2-.01-.3.09-.4.09-.09.2-.23.3-.35.1-.11.13-.2.2-.33.06-.13.03-.25-.02-.35-.05-.1-.44-1.06-.6-1.45-.16-.38-.32-.33-.44-.34-.11 0-.24-.01-.37-.01-.13 0-.34.05-.52.25-.18.2-.68.67-.68 1.62 0 .96.7 1.88.79 2.01.1.13 1.37 2.1 3.33 2.94.46.2.83.32 1.11.41.47.15.9.13 1.24.08.38-.06 1.17-.48 1.33-.94.16-.46.16-.86.11-.94-.05-.09-.18-.14-.38-.24z"/></svg></a>
+<a href="https://wa.me/201102418143?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D9%85%D8%B1%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9%20%D9%84%D8%B4%D8%BA%D9%84%D9%8A" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="راسلني على واتساب" data-track="Contact"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4c-4.34 0-7.87 3.53-7.87 7.87 0 1.39.36 2.73 1.05 3.92L4 20l4.34-1.14a7.86 7.86 0 0 0 3.71.95h.01c4.34 0 7.87-3.53 7.87-7.87a7.85 7.85 0 0 0-2.33-5.62zm-5.55 12.1h-.01a6.55 6.55 0 0 1-3.34-.92l-.24-.14-2.48.65.66-2.42-.16-.25a6.55 6.55 0 0 1-1-3.49c0-3.62 2.95-6.57 6.58-6.57a6.53 6.53 0 0 1 4.65 1.93 6.53 6.53 0 0 1 1.92 4.65c0 3.63-2.95 6.56-6.58 6.56zm3.6-4.92c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1-.13.2-.5.64-.62.77-.11.13-.23.15-.42.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.35-.11-.2-.01-.3.09-.4.09-.09.2-.23.3-.35.1-.11.13-.2.2-.33.06-.13.03-.25-.02-.35-.05-.1-.44-1.06-.6-1.45-.16-.38-.32-.33-.44-.34-.11 0-.24-.01-.37-.01-.13 0-.34.05-.52.25-.18.2-.68.67-.68 1.62 0 .96.7 1.88.79 2.01.1.13 1.37 2.1 3.33 2.94.46.2.83.32 1.11.41.47.15.9.13 1.24.08.38-.06 1.17-.48 1.33-.94.16-.46.16-.86.11-.94-.05-.09-.18-.14-.38-.24z"/></svg></a>
 </body>
 </html>
