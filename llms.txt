@@ -1,6 +1,6 @@
 # Omar Magdy — Meta media buyer, Cairo
 
-> Omar Magdy is an independent Meta media buyer based in Cairo, Egypt. He runs Facebook and Instagram campaigns for private clinics, a mobile-installments retailer and a fashion e-commerce brand, and documents fifteen campaigns with screenshots from live ad accounts.
+> Omar Magdy is an independent Meta media buyer based in Cairo, Egypt. He runs Facebook and Instagram campaigns for private clinics, a mobile-installments retailer and a fashion e-commerce brand, and documents twenty-five campaigns with screenshots from live ad accounts.
 
 ## Key facts
 
@@ -19,4 +19,4 @@
 - https://3omarmagdy.vercel.app/medical-clinic-growth-strategy.html — strategy case study: marketing plan for a specialist clinic (Arabic)
 - https://3omarmagdy.vercel.app/clinic-meta-performance-plan.html — strategy case study: Meta performance plan for a women's health clinic (English)
 
-Last updated: 2026-12-10
+Last updated: 2026-12-29
