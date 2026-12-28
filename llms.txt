@@ -14,8 +14,8 @@
 
 ## Pages
 
-- https://3omarmagdy.vercel.app/ — results, client reviews, web work, about (English)
-- https://3omarmagdy.vercel.app/portfolio.html — Arabic version
+- https://3omarmagdy.vercel.app/ — Arabic page: results, client reviews, web work, about (default)
+- https://3omarmagdy.vercel.app/en.html — English version
 - https://3omarmagdy.vercel.app/medical-clinic-growth-strategy.html — strategy case study: marketing plan for a specialist clinic (Arabic)
 - https://3omarmagdy.vercel.app/clinic-meta-performance-plan.html — strategy case study: Meta performance plan for a women's health clinic (English)
 
