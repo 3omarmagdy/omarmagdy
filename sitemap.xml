@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://3omarmagdy.vercel.app/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
-  <url><loc>https://3omarmagdy.vercel.app/en.html</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
-  <url><loc>https://3omarmagdy.vercel.app/case-study.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://3omarmagdy.vercel.app/gulf-patient-acquisition-strategy.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://3omarmagdy.vercel.app/print-growth-strategy.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://3omarmagdy.vercel.app/services.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-  <url><loc>https://3omarmagdy.vercel.app/projects.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-  <url><loc>https://3omarmagdy.vercel.app/privacy.html</loc><lastmod>2026-12-28</lastmod><priority>0.3</priority></url>
-  <url><loc>https://3omarmagdy.vercel.app/privacy-ar.html</loc><lastmod>2026-12-28</lastmod><priority>0.3</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/ar.html</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/case-studies.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/case-studies-ar.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/services.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/case-study.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/gulf-patient-acquisition-strategy.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/clinic-meta-performance-plan.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/projects.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/medical-clinic-growth-strategy.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/print-growth-strategy.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/course.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/media-buying-course.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/privacy.html</loc><lastmod>2026-12-29</lastmod><priority>0.3</priority></url>
+  <url><loc>https://3omarmagdy.vercel.app/privacy-ar.html</loc><lastmod>2026-12-29</lastmod><priority>0.3</priority></url>
 </urlset>

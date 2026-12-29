@@ -1,8 +1,29 @@
 {
   "redirects": [
-    { "source": "/index-classic.html", "destination": "/", "permanent": false },
-    { "source": "/testimonials.html", "destination": "/#testimonials", "permanent": false },
-    { "source": "/dr-reda-sobhy", "destination": "/", "permanent": false },
-    { "source": "/dr-reda-sobhy/:path*", "destination": "/", "permanent": false }
+    {
+      "source": "/en.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index-classic.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/testimonials.html",
+      "destination": "/#testimonials",
+      "permanent": false
+    },
+    {
+      "source": "/dr-reda-sobhy",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/dr-reda-sobhy/:path*",
+      "destination": "/",
+      "permanent": false
+    }
   ]
 }
