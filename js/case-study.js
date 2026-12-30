@@ -2,13 +2,12 @@
   "use strict";
   var params = new URLSearchParams(window.location.search);
   var requestedId = params.get("id");
-  var article = document.getElementById("campaign-record");
-  var title = document.getElementById("record-title");
-  function fail(message) {
-    title.textContent = message;
-    document.getElementById("record-intro").textContent = "Return to the campaign portfolio to browse available records.";
-    document.getElementById("record-type").textContent = "Record unavailable";
-    article.setAttribute("data-state", "unavailable");
+  function redirectToCaseStudies() {
+    window.location.replace("/case-studies.html");
+  }
+  if (!requestedId) {
+    redirectToCaseStudies();
+    return;
   }
   function addTextSection(container, heading, value) {
     if (!value) return;
@@ -31,7 +30,7 @@
       var records = inventory.campaignRecords || [];
       var record = records.find(function (item) { return item.id === requestedId; });
       if (!record || (record.caseStudyStatus !== "partial" && record.caseStudyStatus !== "full")) {
-        fail("Campaign record not found.");
+        redirectToCaseStudies();
         return;
       }
       document.title = record.title + " | Omar Magdy";
@@ -112,6 +111,6 @@
     })
     .catch(function (error) {
       console.error("Campaign record render failed:", error);
-      fail("Campaign record could not be loaded.");
+      redirectToCaseStudies();
     });
 })();
