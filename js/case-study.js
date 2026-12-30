@@ -9,6 +9,8 @@
     redirectToCaseStudies();
     return;
   }
+  var article = document.getElementById("campaign-record");
+  var title = document.getElementById("record-title");
   function addTextSection(container, heading, value) {
     if (!value) return;
     var section = document.createElement("section");
